@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Schere, Stein, Papier</title>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <a href="index.html#home" class="farbe">EP</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#home">Start</a>
+                <a href="index.html#information">Informationen</a>
+                <a href="index.html#kontakt">Kontakt</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dekorative Quadrate -->
+    <div class="deko-quadrate">
+        <div class="quadrat-gruppe ecke-oben-links">
+            <div class="deko-quadrat gross"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+        </div>
+        <div class="quadrat-gruppe ecke-oben-rechts">
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+            <div class="deko-quadrat gross"></div>
+            <div class="deko-quadrat mittel"></div>
+        </div>
+        <div class="quadrat-gruppe seite-links-oben">
+            <div class="deko-quadrat klein"></div>
+        </div>
+        <div class="quadrat-gruppe seite-rechts-oben">
+            <div class="deko-quadrat mittel"></div>
+        </div>
+        <div class="quadrat-gruppe nav-links">
+        </div>
+        <div class="quadrat-gruppe nav-rechts">
+        </div>
+    </div>
+
+
+    <div class="spiel-seite">
+        
+        <h1 class="farbe spiel-titel">Schere, Stein, Papier</h1>
+        <div class="spiel-panel">
+
+            <div class="move-display">
+                <div class="move-box">
+                    <p>Du</p>
+                    <div class="move-symbol js-player-move"></div>
+                </div>
+                <div class="move-box">
+                    <p>Gegner</p>
+                    <div class="move-symbol js-computer-move"></div>
+                </div>
+            </div>
+
+            <div class="knopf-reihen">
+                <button class="knopf-border knopf-settings" onclick="ergebnis(random(), 'Schere')">
+                    <span class="knopf-innen">Schere</span>
+                </button>
+                <button class="knopf-border knopf-settings" onclick="ergebnis(random(), 'Stein')">
+                    <span class="knopf-innen">Stein</span>
+                </button>
+                <button class="knopf-border knopf-settings" onclick="ergebnis(random(), 'Papier')">
+                    <span class="knopf-innen">Papier</span>
+                </button>
+            </div>
+
+            <div class="result-box">
+                <p class="js-result"></p>
+                <p class="js-score"></p>
+            </div>
+
+            <div class="spiel-optionen">
+                <label class="display-toggle">
+                    <input type="checkbox" id="display-mode-toggle" onchange="toggleDisplayMode(this.checked)">
+                    Objekte
+                </label>
+            </div>
+
+            <button class="knopf-border knopf-settings" onclick="reset()">
+                <span class="knopf-innen">Zurücksetzen</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            <div class="footerTop">
+            </div>
+            <div class="footerMiddle" id="kontakt">
+                <a>E-Mail-Adresse: ericpaliy@gmx.de</a> <br>
+                <a>Telefon: +49 176 64710502</a> 
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script src="script.js"></script>
+</html>

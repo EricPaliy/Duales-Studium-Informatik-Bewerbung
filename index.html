@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Bewerbungsportfolio Eric Paliy</title>
+</head>
+<body>
+    <!-- Navigations Bar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <a href="index.html#home" class="farbe">EP</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#home">Start</a>
+                <a href="index.html#information">Informationen</a>
+                <a href="index.html#kontakt">Kontakt</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dekorative Quadrate -->
+    <div class="deko-quadrate">
+        <div class="quadrat-gruppe ecke-oben-links">
+            <div class="deko-quadrat gross"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+        </div>
+        <div class="quadrat-gruppe ecke-oben-rechts">
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+            <div class="deko-quadrat gross"></div>
+            <div class="deko-quadrat mittel"></div>
+        </div>
+        <div class="quadrat-gruppe seite-links-oben">
+            <div class="deko-quadrat klein"></div>
+        </div>
+        <div class="quadrat-gruppe seite-rechts-oben">
+            <div class="deko-quadrat mittel"></div>
+        </div>
+        <div class="quadrat-gruppe nav-links">
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+            <div class="deko-quadrat gross"></div>
+        </div>
+        <div class="quadrat-gruppe nav-rechts">
+            <div class="deko-quadrat klein"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat mittel"></div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-bereich" id="home">
+        <img src="grid.png" alt="hintergrund" class="grid-hintergrund">
+        <div class="hero-inhalt">
+            <div class="text-container">
+                <div class="typing-text">
+                    <p class="farbe begruessung" id="typing-text-1"></p>
+                    <h1 class="farbe name" id="typing-text-2"></h1>
+                </div>
+                <br><br>
+                <p class="untertitel">
+                    Bewerbung für ein Duales Studium <br>
+                    Studiengang: Informatik dual (B.Sc.)
+                </p>
+            </div>
+            <div class="bild-container">
+                <div class="profilbild-platzhalter">
+                    <div class="bild-div farbe">
+                        <img src="ich.jpg" alt="Bild von mir" height="400px" width="auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Information Buttons -->
+    <section class="information" id="information">
+        <div class="knopf-container">
+            <div>
+                <button class="knopf-border" onclick="bereichZeigen('ueber-mich')">
+                    <span class="knopf-innen">
+                        <p class="farbe">Anschreiben</p>
+                    </span>
+                </button>
+            </div>
+            <div>
+                <button class="knopf-border" onclick="bereichZeigen('lebenslauf')">
+                    <span class="knopf-innen">
+                        <p class="farbe">Lebenslauf</p>
+                    </span>
+                </button>
+            </div>
+            <div>
+                <button class="knopf-border" onclick="bereichZeigen('projekte')">
+                    <span class="knopf-innen">
+                        <p class="farbe">Projekte</p>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Sections -->
+    <section class="inhalt-bereich">
+        <!-- Willkommens-Box -->
+        <div id="willkommen" class="inhalt-box">
+            <h2 class="farbe">Willkommen</h2>
+            <div class="inhalt-innen">
+                <p>Vielen Dank für Ihr Interesse an meiner Bewerbung!</p>
+                <p>Nutzen Sie die Buttons oben, um mehr über mich zu erfahren.</p>
+            </div>
+        </div>
+
+        <!-- Anschreiben Section -->
+        <div id="ueber-mich" class="inhalt-box versteckt">
+            <h2 class="farbe">Anschreiben</h2>
+            <div class="inhalt-innen">
+                <br>
+                <br> Sehr geehrete Damen und Herren, <br><br><br>
+                <p>Für mein Duales Studium im Studiengang Informatik ab 
+                dem Jahr 2027 suche ich einen Kooperationspartner. </p>
+                <p>Derzeit habe ich die Qualifikationsphase Q2 erfolgreich 
+                abgeschlossen und strebe nach dem Abschluss der Q4 
+                den Erwerb der Allgemeinen Hochschulreife an. 
+                Informatik zu studieren ist mein langjähriger Wunsch. 
+                Im Rahmen meiner gymnasialen Bildung habe ich seit 
+                der siebten Klasse Informatik als mein Wahlunterricht 
+                gewählt und dadurch erste Einblicke in 
+                Programmiersprachen wie HTML, SQL und Java erhalten.</p>
+                
+                <p>Darüber hinaus habe ich mein Schulpraktikum bei 
+                Sybit GmbH in Offenbach absolviert. Dort habe ich 
+                selbstständig an einer Webseite gearbeitet und 
+                konnte erste praktische Erfahrungen mit der Sprache 
+                PHP sammeln. </p>
+                
+                <p>Zudem habe ich in meiner Freizeit geübt, 
+                Webseiten zu erstellen. Ein Beispiel davon ist 
+                diese Webseite.</p>
+
+                <p>Zu meinen persönlichen Stärken zählen insbesondere 
+                Zielstrebigkeit, Lernbereitschaft und Flexibilität. 
+                Ich bin motiviert, im dualen Studium neue Kompetenzen 
+                zu erwerben und mich weiterzuentwickeln. </p>
+                
+                <p>Über eine 
+                Rückmeldung von Ihnen würde ich mich freuen.</p>
+                <br><br>
+                Mit freundlichen Grüßen,<br>
+                Eric Paliy
+                
+            </div>
+        </div>
+
+        <!-- Lebenslauf Section -->
+        <div id="lebenslauf" class="inhalt-box versteckt">
+            <h2 class="farbe">Mein Lebenslauf</h2>
+            <div class="inhalt-innen">
+                <h3>Schule</h3>
+                <strong>08.2018 - 07.2027</strong> <br>
+                <ul>
+                    <li>Albert-Schweitzer-Schule </li>
+                    <li>Gymnasium</li>
+                    <li>Offenbach</li>
+                </ul>
+
+                <br>
+
+                <strong>09.2014 - 06.2018</strong> <br>
+                <ul>
+                    <li>Eichendorffschule</li>
+                    <li>Grundschule</li>
+                    <li>Offenbach</li>
+                </ul>
+
+                <br><br>
+                
+                <h3>Praktikum</h3>
+                <strong>31.10.2022 - 11.11.2022</strong> <br>
+                <ul>
+                    <li>Sybit GmbH</li>
+                </ul>
+
+                <br><br>
+
+                <h3>Sprachen</h3>
+                <strong>Deutsch</strong> <br>
+                <ul>
+                    <li>Muttersprache</li>
+                </ul>
+                <br>
+
+                <strong>Englisch</strong> <br>
+                <ul>
+                    <li>sehr gut</li>
+                </ul>
+                <br>
+
+                <strong>Französisch</strong> <br>
+                <ul>
+                    <li>Grundkenntnisse</li>
+                </ul>
+                <br>
+
+            </div>
+        </div>
+
+        <!-- Projekte Section -->
+        <div id="projekte" class="inhalt-box versteckt">
+            <h2 class="farbe">Meine Projekte</h2>
+            <div class="inhalt-innen">
+                <div class="projekt-grid">
+                    <div class="projekt-karte">
+                        <h3>Taschenrechner</h3>
+                        Ein einfacher Rechner. <br>
+                        <a href="taschenrechner.html" class="projekt-link">ansehen</a>
+                    </div>
+                    <br><br>
+                    <div class="projekt-karte">
+                        <h3>Schere, Stein, Papier</h3>
+                        Schere, Stein, Papier gegen einen Computer.<br>
+                        <a href="schere-stein-papier.html" class="projekt-link">ansehen</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            <div class="footerTop">
+            </div>
+            <div class="footerMiddle" id="kontakt">
+                <a>E-Mail-Adresse: ericpaliy@gmx.de</a> <br>
+                <a>Telefon: +49 176 64710502</a> 
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script src="script.js"></script>
+</html>

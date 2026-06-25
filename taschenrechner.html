@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Taschenrechner</title>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-logo">
+                <a href="index.html#home" class="farbe">EP</a>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#home">Start</a>
+                <a href="index.html#information">Informationen</a>
+                <a href="index.html#kontakt">Kontakt</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dekorative Quadrate -->
+    <div class="deko-quadrate">
+        <div class="quadrat-gruppe ecke-oben-links">
+            <div class="deko-quadrat gross"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+        </div>
+        <div class="quadrat-gruppe ecke-oben-rechts">
+            <div class="deko-quadrat mittel"></div>
+            <div class="deko-quadrat klein"></div>
+            <div class="deko-quadrat gross"></div>
+            <div class="deko-quadrat mittel"></div>
+        </div>
+        <div class="quadrat-gruppe seite-links-oben">
+            <div class="deko-quadrat klein"></div>
+        </div>
+        <div class="quadrat-gruppe seite-rechts-oben">
+            <div class="deko-quadrat mittel"></div>
+        </div>
+        <div class="quadrat-gruppe nav-links">
+            
+        </div>
+        <div class="quadrat-gruppe nav-rechts">
+            
+        </div>
+    </div>
+
+    
+
+
+
+
+    <div class="hintergrundTR">
+        
+        <h2 class="farbe taschenrechner-title">Taschenrechner</h2>
+
+        <div class="taschenrechner">
+            <div class="rechnung-hg">
+                <input type="text" class="rechenweg" readonly>
+            </div>
+
+            <div class="knopf-kasten">
+                <div class="knopf-reihen">
+                    <button class="knopf-border knopf-settings" onclick="clearInput()">
+                        <span class="knopf-innen">C</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('/')">
+                        <span class="knopf-innen">/</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('*')">
+                        <span class="knopf-innen">*</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('-')">
+                        <span class="knopf-innen">-</span>
+                    </button>
+                </div>
+
+                <div class="knopf-reihen">
+                    <button class="knopf-border knopf-settings" onclick="eingabe('7')">
+                        <span class="knopf-innen">7</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('8')">
+                        <span class="knopf-innen">8</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('9')">
+                        <span class="knopf-innen">9</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('+')">
+                        <span class="knopf-innen">+</span>
+                    </button>
+                </div>
+
+                <div class="knopf-reihen">
+                    <button class="knopf-border knopf-settings" onclick="eingabe('4')">
+                        <span class="knopf-innen">4</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('5')">
+                        <span class="knopf-innen">5</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('6')">
+                        <span class="knopf-innen">6</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="ergebnisRechnen()">
+                        <span class="knopf-innen">=</span>
+                    </button>
+                </div>
+
+                <div class="knopf-reihen">
+                    <button class="knopf-border knopf-settings" onclick="eingabe('1')">
+                        <span class="knopf-innen">1</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('2')">
+                        <span class="knopf-innen">2</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('3')">
+                        <span class="knopf-innen">3</span>
+                    </button>
+                    <button class="knopf-border knopf-settings" onclick="eingabe('0')">
+                        <span class="knopf-innen">0</span>
+                    </button>
+                </div>
+            </div>
+
+
+
+
+
+
+        </div>
+
+    </div>
+
+
+
+    
+
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            <div class="footerTop">
+            </div>
+            <div class="footerMiddle" id="kontakt">
+                <a>E-Mail-Adresse: ericpaliy@gmx.de</a> <br>
+                <a>Telefon: +49 176 64710502</a> 
+            </div>
+        </div>
+    </footer>
+
+</body>
+<script src="script.js"></script>
+</html>
